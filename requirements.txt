@@ -1,0 +1,9 @@
+streamlit>=1.40
+pymupdf
+requests
+gTTS
+pandas
+pytesseract
+pillow
+rapidocr-onnxruntime
+numpy
